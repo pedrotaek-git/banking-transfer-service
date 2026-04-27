@@ -1,0 +1,33 @@
+# Maven / Java
+target/
+**/target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS / logs
+.DS_Store
+Thumbs.db
+*.log
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Local stack data (must be regenerated per clone)
+stack_local_environment/.data/
+stack_local_environment/postgres_data/
+stack_local_environment/mailpit_data/
+
+# Local Maven deploy/cache generated inside project
+.maven-deploy-repo/
